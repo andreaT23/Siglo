@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "806952291941",
+    "firebase_url": "https://siglo100-e49ca-default-rtdb.firebaseio.com",
+    "project_id": "siglo100-e49ca",
+    "storage_bucket": "siglo100-e49ca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:806952291941:android:e152cab81b3e116367008c",
+        "android_client_info": {
+          "package_name": "com.example.siglo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "806952291941-lkd7lsi10ess0dje71b8qeihujde0138.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC41V3ZjTpieTQtNcMB4rlFECZ5D91HiZo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "806952291941-lkd7lsi10ess0dje71b8qeihujde0138.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
